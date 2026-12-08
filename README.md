@@ -12,5 +12,6 @@ Creates a thread in the parent process.
 Creates a child process using fork().
 Displays Process IDs (PID) and Thread IDs (TID).
 Compares synchronized and unsynchronized execution.
+
 Compilation
 gcc p1_oghenedore.c -o p1_oghenedore -pthread
