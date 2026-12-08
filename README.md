@@ -4,6 +4,7 @@ This program demonstrates the creation of processes and threads in Linux using t
 Two variants are implemented:
 - Parent waits for child using wait()
 - Parent does not wait for child
+  
 The objective is to observe how process scheduling affects output order and execution behavior.
 
 # Features
