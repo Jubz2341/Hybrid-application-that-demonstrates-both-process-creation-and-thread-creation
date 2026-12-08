@@ -7,11 +7,11 @@ Parent waits for child using wait()
 Parent does not wait for child
 The objective is to observe how process scheduling affects output order and execution behavior.
 
-Features
+# Features
 Creates a thread in the parent process.
 Creates a child process using fork().
 Displays Process IDs (PID) and Thread IDs (TID).
 Compares synchronized and unsynchronized execution.
 
-Compilation
+# Compilation
 gcc p1_oghenedore.c -o p1_oghenedore -pthread
