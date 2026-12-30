@@ -23,3 +23,10 @@ gcc p1_oghenedore.c -o p1_oghenedore -pthread
 ![Variants with and without wait](Screenshoot%20of%20Variant%20with%20and%20without%20wait.png)
 
 The example illustrates scheduling and synchronization behavior; concurrent output ordering may vary between runs.
+
+
+## Demo screenshot
+
+Process and thread creation with waiting and non-waiting execution modes.
+
+![Hybrid application that demonstrates both process creation and thread creation demo output](04-Hybrid-application-that-demonstrates-both-process-creation-and-thread-creation%281%29.png)
